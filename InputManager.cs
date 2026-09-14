@@ -3,7 +3,6 @@ using System.Linq;
 using Godot;
 using DotNetInputManager.InputImageMapping;
 using Godot.Collections;
-using Array = Godot.Collections.Array;
 
 namespace DotNetInputManager;
 
