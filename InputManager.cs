@@ -6,6 +6,7 @@ using Godot.Collections;
 
 namespace DotNetInputManager;
 
+[GlobalClass]
 public partial class InputManager : Node
 {
     public static InputManager Instance { get; private set; }
